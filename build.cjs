@@ -1,0 +1,1 @@
+const fs=require('node:fs');let s=fs.readFileSync('template.html','utf8');for(const [m,f] of [['/*CORE*/','core.js'],['/*UI*/','ui.js']])s=s.replace(m,()=>fs.readFileSync(f,'utf8'));fs.writeFileSync('index.html',s);
